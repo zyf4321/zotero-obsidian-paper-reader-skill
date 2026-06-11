@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+dist/
+build/
+*.zip
+*.pdf
+assets/
+Obsidian_*/
+_test*

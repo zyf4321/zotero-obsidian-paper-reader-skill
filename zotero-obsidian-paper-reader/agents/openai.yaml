@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero Obsidian Paper Reader"
+  short_description: "Build bilingual Obsidian deep-reading packs from Zotero PDFs."
+  default_prompt: "Use $zotero-obsidian-paper-reader to turn Zotero PDFs into a bilingual Obsidian paper-reading vault with figures, translations, and reviewer critique."
